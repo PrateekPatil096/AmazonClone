@@ -1,0 +1,31 @@
+# AmazonClone
+
+This is a simple **Amazon homepage clone** created using **HTML and CSS**.
+The project replicates the basic layout of the Amazon website for learning and practice.
+
+## Features
+
+* Navigation bar with logo, search bar, and cart
+* Hero section with promotional banner
+* Product category boxes
+* Footer section with links
+* Responsive layout using Flexbox
+
+## Technologies Used
+
+* HTML5
+* CSS3
+* Font Awesome icons
+
+## Project Files
+
+* `project.html` – Main webpage
+* `style.css` – Styling for the website
+* `amazon_logo.png` – Logo image
+* `hero_image.jpg` – Hero banner image
+
+## Purpose
+
+This project was created to practice **frontend web development** and understand layout design similar to Amazon.
+
+
